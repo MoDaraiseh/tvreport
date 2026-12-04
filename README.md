@@ -16,7 +16,7 @@ Each report is emailed (HTML with a plain-text alternative) and saved as `report
 ## How it works
 
 ```
-TradingView scanner (via tradingview-screener) ─► DataProvider ─► data-quality gates
+TradingView scanner (via tradingview-screener, vendored) ─► DataProvider ─► data-quality gates
   ─► scores (0–100) ─► BUY / HOLD / SELL ─► overview, performance ─► HTML/text/Markdown ─► SMTP
 ```
 

@@ -4,7 +4,7 @@ tvreport is a transparent, deterministic, rule-based technical screen. There are
 
 ## Data source
 
-TradingView has no official public API. tvreport uses the [`tradingview-screener`](https://pypi.org/project/tradingview-screener/) package (3.2.2), which queries TradingView's scanner endpoint (`scanner.tradingview.com/america/scan`). It does not scrape rendered tradingview.com pages. All access goes through the `DataProvider` interface (`src/tvreport/providers/base.py`), so another provider can be added later without touching anything above it.
+TradingView has no official public API. tvreport uses the `tradingview-screener` package (3.2.2, MIT), which queries TradingView's scanner endpoint (`scanner.tradingview.com/america/scan`). It does not scrape rendered tradingview.com pages. The package was removed from PyPI in late 2026, so a verified copy is vendored in `src/tvreport/_vendor/` (see its [README](src/tvreport/_vendor/README.md)). All access goes through the `DataProvider` interface (`src/tvreport/providers/base.py`), so another provider can be added later without touching anything above it.
 
 The following were verified live on 2026-10-27 with `scripts/discover_fields.py`, and the raw responses are saved in `tests/fixtures/`.
 
