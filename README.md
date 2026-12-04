@@ -11,7 +11,7 @@ Builds a rule-based US stock market report from TradingView scanner data twice a
 
 Each report is emailed (HTML with a plain-text alternative) and saved as `reports/YYYY-MM-DD-{monday|friday}.html` and `.md`. Every pick and its reference price is stored in `data/history.db`. The scoring is deterministic and documented formula by formula in [METHODOLOGY.md](METHODOLOGY.md). It is an automated technical screen, **not financial advice**.
 
-**Status (16 Nov 2026):** no scheduled report has been sent from this repository yet, so `reports/` is still empty. GitHub delivered every scheduled trigger after its window had closed (see [Schedule](#schedule-timezone-critical)), and the repository's SMTP secrets are not set.
+**Status (4 Dec 2026):** no report has been sent from this repository yet, so `reports/` is still empty. The repository's SMTP secrets are not set, so the scheduled runs that reach the report step stop with `missing SMTP settings` (most recently on 28 and 30 Nov 2026). Before mid-November, GitHub delivered every scheduled trigger after its window had closed (see [Schedule](#schedule-timezone-critical)); late triggers now build a `[DELAYED]` report instead.
 
 ## How it works
 
