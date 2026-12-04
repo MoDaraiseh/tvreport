@@ -1,5 +1,8 @@
 """TradingView provider, via the `tradingview-screener` package (scanner endpoint).
 
+The package is vendored in `tvreport._vendor` (it was removed from PyPI; see
+`src/tvreport/_vendor/README.md`).
+
 Field names, units and symbols here were verified live on 2026-10-27 with
 tradingview-screener 3.2.2 (see scripts/discover_fields.py and METHODOLOGY.md):
 
@@ -23,9 +26,9 @@ from typing import Any
 
 import pandas as pd
 import requests
-from tradingview_screener.column import col
-from tradingview_screener.query import Query
 
+from .._vendor.tradingview_screener.column import col
+from .._vendor.tradingview_screener.query import Query
 from ..config import ProviderConfig, UniverseConfig
 from .base import INDEX_COLUMNS, STOCK_COLUMNS, DataProvider, ProviderError
 
