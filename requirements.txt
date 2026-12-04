@@ -2,21 +2,21 @@
 # Top-level: requests, pandas, numpy, pandas_market_calendars, pydantic, PyYAML, Jinja2.
 # tradingview-screener 3.2.2 is vendored in src/tvreport/_vendor/ (removed from PyPI).
 annotated-types==0.8.0
-certifi==2026.10.23
-charset-normalizer==3.5.2
-exchange_calendars==4.13.2
+certifi==2026.11.20
+charset-normalizer==3.5.3
+exchange_calendars==4.13.4
 idna==3.20
 Jinja2==3.1.6
 korean_lunar_calendar==0.4.0
 MarkupSafe==3.0.4
 numpy==2.5.4
-pandas==3.1.1
-pandas_market_calendars==5.6.0
-pydantic==2.14.3
-pydantic_core==2.50.4
+pandas==3.1.2
+pandas_market_calendars==5.7.0
+pydantic==2.14.4
+pydantic_core==2.50.5
 pyluach==2.3.0
 python-dateutil==4.0.0
-PyYAML==6.0.3
+PyYAML==6.0.4
 requests==2.34.2
 six==1.17.0
 toolz==1.2.0
